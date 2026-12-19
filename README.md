@@ -19,3 +19,6 @@ My main responsibilities were:
 
 - Engine: Unity 6
 - Language: C#
+## Play the game
+https://pichy-studios.itch.io/the-twisted-pages
+
